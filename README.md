@@ -1,3 +1,15 @@
+> *2026-11-29:* This is `m4-probe`, not `svc-hello`. It is the throwaway
+> repository that milestone M4's probes, P1 to P4, ran against. It began as
+> a copy of `svc-hello`, and the text below and `CITATION.cff` are
+> `svc-hello`'s as they were copied. M4 was dropped before its first agent
+> pull request on `svc-hello`. The probes opened six pull requests here with
+> the agent App, and three were merged; they were probes, not the
+> milestone's run. This repository is kept as a record of the dropped agent
+> work and is no longer developed. M4's closing entry is
+> [m4-factory-slice.md](https://github.com/platform-factory/platform-factory-concept/blob/main/docs/build-log/m4-factory-slice.md),
+> and the decision is
+> [ADR-0025](https://github.com/platform-factory/platform-factory-concept/blob/main/docs/adr/0025-the-agent-layer-is-not-pursued.md).
+
 # svc-hello
 
 The canonical example service for the Platform Factory. It is deliberately
